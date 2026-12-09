@@ -1,0 +1,42 @@
+ipconfig (our device information) 
+
+ping google.com  (test connectivity by sending echo packes)
+
+nslookup google.com (do dns query to find addresses also work reverse)
+
+tracert google.com (traces packets each hop and its latency)
+
+arp -a (shows mapping if ipadd with dest addresses)
+
+netstat (show network connection and listening ports)
+
+netstat -an (same but in mumeric format)
+
+netstat -ano (same but also display process id)
+
+netstat -s (show stats each protocol)
+
+netstat -e (show inference stat)
+
+nbtstat (tcp/ip statictics)
+
+nbtstat -n (NetBIOS)
+
+nbtstat -c (shows cache names)
+
+nbtstat -s (shows dest ip too)
+
+route (shows different commands on routes)
+
+route print (display table)
+
+route add 190.168.2.0 mask 255.255.255.0 192.168.1.1
+
+route delete 190.168.2.0
+
+
+
+
+
+
+(arp -s 157.55.85.212 00-aa-00-62-c6-09 arp -d 157.55.85.212) avoid uses to add new maping and delete mapping
